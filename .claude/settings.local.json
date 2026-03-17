@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npx skills:*)",
+      "Bash(node:*)",
+      "Bash(cd:*)",
+      "Bash(powershell:*)",
+      "WebSearch",
+      "Bash(gh auth:*)",
+      "Bash(git init:*)"
+    ]
+  }
+}
